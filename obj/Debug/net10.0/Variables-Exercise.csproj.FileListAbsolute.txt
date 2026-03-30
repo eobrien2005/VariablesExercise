@@ -1,0 +1,5 @@
+C:\Users\ewobrie\Documents\repos\Variables-Exercise\obj\Debug\net10.0\Variables-Exercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ewobrie\Documents\repos\Variables-Exercise\obj\Debug\net10.0\Variables-Exercise.AssemblyInfoInputs.cache
+C:\Users\ewobrie\Documents\repos\Variables-Exercise\obj\Debug\net10.0\Variables-Exercise.AssemblyInfo.cs
+C:\Users\ewobrie\Documents\repos\Variables-Exercise\obj\Debug\net10.0\Variables-Exercise.csproj.CoreCompileInputs.cache
+C:\Users\ewobrie\Documents\repos\Variables-Exercise\obj\Debug\net10.0\Variables-Exercise.sourcelink.json
